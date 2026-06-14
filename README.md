@@ -1,4 +1,5 @@
 # assignment_5
+<img width="1080" height="2400" alt="WhatsApp Image 2026-06-14 at 14 54 47" src="https://github.com/user-attachments/assets/65ddaf2e-3cb9-4957-9621-af03d6b3b227" />
 
 A new Flutter project.
 
